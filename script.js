@@ -1,10 +1,9 @@
-// Set this to your registration form URL before accepting registrations.
-const registrationUrl = '';
+const registrationUrl = 'https://forms.yandex.ru/u/6b30c6b04a052db7f77515c2';
 
 document.querySelectorAll('.booking-trigger').forEach((button) => {
   button.addEventListener('click', () => {
     if (registrationUrl) {
-      window.location.assign(registrationUrl);
+      window.open(registrationUrl, '_blank', 'noopener,noreferrer');
     } else {
       window.alert('Ссылка на форму записи скоро появится.');
     }
