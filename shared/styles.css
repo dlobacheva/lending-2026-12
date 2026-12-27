@@ -51,7 +51,6 @@ p + p { margin-top: var(--space-2); }
   display: flex;
   align-items: center;
   color: white;
-  background: linear-gradient(90deg, rgba(0,0,0,.62), rgba(0,0,0,.18)), url('./images/hero-circle.jpg') center 30% / cover no-repeat #241a15;
 }
 .hero-content {
   display: flex;
@@ -177,7 +176,7 @@ footer p { max-width: 720px; }
 @media (max-width: 760px) {
   :root { --heading-card: 1.125rem; --space-3: 16px; --space-4: 20px; }
   .wrap { width: calc(100% - 32px); }
-  .hero { min-height: 70svh; background-position: 63% center; background-image: linear-gradient(90deg, rgba(0,0,0,.76), rgba(0,0,0,.38)), url('./images/hero-circle.jpg'); }
+  .hero { min-height: 70svh; }
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .two, .three, .host { grid-template-columns: 1fr; }
   .card, .faq-item, .meeting > div:not(.meeting-photo) { padding: var(--space-2); }
