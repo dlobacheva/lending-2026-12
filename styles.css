@@ -191,7 +191,7 @@ footer p { max-width: 720px; }
 .contact-intro { color: #e7dff0; font-size: 1.0625rem; }
 .contact-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-2);
   margin-top: var(--space-4);
 }
@@ -225,10 +225,6 @@ footer p { max-width: 720px; }
 .contact-link small { color: #e7dff0; font-size: var(--text-small); overflow-wrap: anywhere; }
 @media (max-width: 760px) {
   .contact-grid { grid-template-columns: 1fr; }
-}
-@media (min-width: 761px) and (max-width: 1000px) {
-  .contact-link { flex-direction: column; align-items: flex-start; gap: 8px; }
-  .contact-icon { flex: 0 0 40px; width: 40px; }
 }
 
 .hero-booking, .schedule-booking {
